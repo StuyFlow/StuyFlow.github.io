@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.b8dceec9.css",
-    "main.js": "/static/js/main.9ebcd5ab.js",
+    "main.js": "/static/js/main.14f21b27.js",
     "static/media/board-2019-2.png": "/static/media/board-2019-2.18145b06e459159dea33.png",
     "static/media/background_video.mp4": "/static/media/background_video.a1ed5dcca86683c486a8.mp4",
     "static/media/board_2019-0.png": "/static/media/board_2019-0.946196f826e1edcb6f29.png",
@@ -92,6 +92,7 @@
     "static/media/flower_exposure3.png": "/static/media/flower_exposure3.41e13857fe627eb826e6.png",
     "static/media/iree.png": "/static/media/iree.b43e23128644a67cbdeb.png",
     "static/media/whip_exposure0.png": "/static/media/whip_exposure0.7c9ed366843825384140.png",
+    "static/media/claire.jpg": "/static/media/claire.411516dd710717d74f9d.jpg",
     "static/media/random_exposure.png": "/static/media/random_exposure.c58648c175d039bc4881.png",
     "static/media/sophfrosh-sing-2018-5.png": "/static/media/sophfrosh-sing-2018-5.ad11671dea6adb0b6e68.png",
     "static/media/studio-07052019.png": "/static/media/studio-07052019.229d84b05237eda0fc86.png",
@@ -100,6 +101,7 @@
     "static/media/sophfrosh-sing-2020-0.png": "/static/media/sophfrosh-sing-2020-0.b5db130ec11c14d24a38.png",
     "static/media/podpoi_handles.jpg": "/static/media/podpoi_handles.986edc7f8a67d4b07f53.jpg",
     "static/media/flower_exposure1.png": "/static/media/flower_exposure1.4fbc4cd42eb604cdb4d3.png",
+    "static/media/jesso.jpg": "/static/media/jesso.4306bf13d2796b998777.jpg",
     "static/media/some_exposure.png": "/static/media/some_exposure.1f764f001c684174029b.png",
     "static/media/sarah.jpg": "/static/media/sarah.ac28b6a50e9528b94d19.jpg",
     "static/media/some_show_0.png": "/static/media/some_show_0.ab94692d65cd74d1c057.png",
@@ -121,6 +123,7 @@
     "static/media/emerie_ngai.jpg": "/static/media/emerie_ngai.ec2153475da750dd0d0f.jpg",
     "static/media/sos-2020-0.png": "/static/media/sos-2020-0.93c449b4fe44ce892db5.png",
     "static/media/composite-iso-baton.png": "/static/media/composite-iso-baton.703e8caa6227090bc52c.png",
+    "static/media/angelina.jpg": "/static/media/angelina.ea8b6ee8d423c9f2d23a.jpg",
     "static/media/some_show_3.png": "/static/media/some_show_3.77266f6fd5a687eadb77.png",
     "static/media/background_photo.jpg": "/static/media/background_photo.821d383474a80d253254.jpg",
     "static/media/mcs.png": "/static/media/mcs.49f24c6e19ecc20f8354.png",
@@ -175,10 +178,13 @@
     "static/media/stuysquad-2019-0.png": "/static/media/stuysquad-2019-0.fbeb68519ac3e2a6dd97.png",
     "static/media/senior_sing_2020.png": "/static/media/senior_sing_2020.68d6f81c7e036f8a2920.png",
     "static/media/khandaker_ridwan.jpg": "/static/media/khandaker_ridwan.b16f2ea45fb7098336d9.jpg",
+    "static/media/iris.jpg": "/static/media/iris.1e30c397ece521a35be9.jpg",
+    "static/media/iree1.jpg": "/static/media/iree1.05dc8d8a68429a47f00f.jpg",
     "static/media/kevin_shaw.jpg": "/static/media/kevin_shaw.b2f145f0709b7ac042ef.jpg",
     "static/media/tiffany_leong.jpg": "/static/media/tiffany_leong.503b331c12e1a1f0f06e.jpg",
     "static/media/kevin_yan.jpg": "/static/media/kevin_yan.4af544c45fbfdc3cf280.jpg",
     "static/media/stuysquad_2020.png": "/static/media/stuysquad_2020.b047b0896d9b8dbe6495.png",
+    "static/media/felicity1.jpg": "/static/media/felicity1.5b81fd01490d742001df.jpg",
     "static/media/constance_chen.jpg": "/static/media/constance_chen.ec4fd018cf7a338c535b.jpg",
     "static/media/alan_zhou.jpg": "/static/media/alan_zhou.0c7d0f06a01847a00fa3.jpg",
     "static/media/celeste_cheung.jpg": "/static/media/celeste_cheung.01c39adeab95335529d8.jpg",
@@ -197,6 +203,7 @@
     "static/media/tiffany.jpg": "/static/media/tiffany.c1229f2f432af2fbcd6b.jpg",
     "static/media/carol_chin.jpg": "/static/media/carol_chin.b5eada33feb3b0c96738.jpg",
     "static/media/annki_dong.jpg": "/static/media/annki_dong.25675db68d842cc17d01.jpg",
+    "static/media/nancy.jpg": "/static/media/nancy.bf13b2620fa355d04f43.jpg",
     "static/media/Abel-Regular.ttf": "/static/media/Abel-Regular.3843f456cf56d275baf6.ttf",
     "static/media/drexfactor.jpg": "/static/media/drexfactor.0be5b1113c4714ce44e8.jpg",
     "static/media/jennifer_sun.jpg": "/static/media/jennifer_sun.428538c36c872dcdd99b.jpg",
@@ -214,10 +221,10 @@
     "static/media/playpoi.jpg": "/static/media/playpoi.54670ace74dff5702068.jpg",
     "index.html": "/index.html",
     "main.b8dceec9.css.map": "/static/css/main.b8dceec9.css.map",
-    "main.9ebcd5ab.js.map": "/static/js/main.9ebcd5ab.js.map"
+    "main.14f21b27.js.map": "/static/js/main.14f21b27.js.map"
   },
   "entrypoints": [
     "static/css/main.b8dceec9.css",
-    "static/js/main.9ebcd5ab.js"
+    "static/js/main.14f21b27.js"
   ]
 }
